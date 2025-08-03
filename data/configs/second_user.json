@@ -1,0 +1,32 @@
+{
+    "fields_definiton": {
+        "entity_id": [
+            "id"
+        ],
+        "first_name": [
+            "first_name"
+        ],
+        "last_name": [
+            "last_name"
+        ],
+        "email": [
+            "email"
+        ],
+        "gender": [
+            "gender"
+        ],
+        "ip_address": [
+            "ip_address"
+        ],
+        "date": [
+            "date"
+        ],
+        "message": [
+            "message"
+        ]
+    },
+    "date_time_config": {
+        "day_first": true
+    },
+    "delimiter": ","
+}

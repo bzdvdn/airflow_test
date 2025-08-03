@@ -1,0 +1,32 @@
+{
+    "fields_definiton": {
+        "entity_id": [
+            "ROW_ID"
+        ],
+        "first_name": [
+            "name"
+        ],
+        "last_name": [
+            "last_name"
+        ],
+        "email": [
+            "EmailAdress"
+        ],
+        "gender": [
+            "gender"
+        ],
+        "ip_address": [
+            "ip"
+        ],
+        "date": [
+            "createDate"
+        ],
+        "message": [
+            "message"
+        ]
+    },
+    "date_time_config": {
+        "day_first": true
+    },
+    "delimiter": ","
+}
